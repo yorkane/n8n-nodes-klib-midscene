@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "es2019",
+    "module": "node16",
+    "moduleResolution": "node16",
+    "lib": ["es2019", "dom"],
+    "rootDir": "nodes",
+    "outDir": "dist/nodes",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["nodes/**/*"],
+  "exclude": ["node_modules", "dist"]
+}

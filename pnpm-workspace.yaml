@@ -1,0 +1,11 @@
+ignoredBuiltDependencies:
+  - '@sentry-internal/node-native-stacktrace'
+  - cpu-features
+  - es5-ext
+  - esbuild
+  - gui
+  - sharp
+  - ssh2
+
+onlyBuiltDependencies:
+  - eslint-plugin-n8n-nodes-base
